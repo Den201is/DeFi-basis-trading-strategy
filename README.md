@@ -1,4 +1,5 @@
-# Прогнозирование funding в BTC spot–perpetual стратегии Заикин Денис
+# Заикин Денис
+# Прогнозирование funding в BTC spot–perpetual стратегии 
 
 Исследование сравнивает стратегию входа и выхода по прогнозу funding со статическим удержанием пары UBTC/USDC и BTC perpetual на Hyperliquid. В качестве ориентира используется размещение USDC в Aave V3 на Ethereum. Модель реализована на Fractal 1.4.0.
 
