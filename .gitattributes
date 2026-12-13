@@ -1,0 +1,2 @@
+# Preserve the exact bytes recorded in data/sources.json.
+/data/*.csv -text
